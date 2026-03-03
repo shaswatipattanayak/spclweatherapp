@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast | Shaswati</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="sunny-bg">
+
+    <div class="container">
+
+        <!-- ================= SEARCH SECTION ================= -->
+        <section class="search-section">
+
+            <div class="controls-top">
+                <button id="theme-toggle" title="Toggle Dark Mode">🌓</button>
+            </div>
+
+            <div class="search-box">
+                <input 
+                    type="text" 
+                    id="city-input" 
+                    placeholder="Enter city name..." 
+                    autocomplete="off"
+                >
+                <button id="search-btn">🔍</button>
+                <button id="refresh-btn" title="Refresh Data">🔄</button>
+            </div>
+
+            <div class="location-info">
+                <h2 id="city-name">Loading...</h2>
+                <span id="current-date"></span>
+            </div>
+
+        </section>
+
+        <!-- ================= CURRENT WEATHER ================= -->
+        <section class="current-weather">
+
+            <div class="weather-main">
+
+                <div class="weather-icon-container">
+                    <div class="weather-icon" id="main-icon">☀️</div>
+                </div>
+
+                <div class="temperature-display">
+                    <span id="current-temp">--</span>
+                    <span class="unit">°C</span>
+                </div>
+
+                <div class="weather-description" id="weather-desc">
+                    --
+                </div>
+
+            </div>
+
+            <div class="weather-details">
+
+                <div class="detail-card">
+                    <div class="detail-icon">💧</div>
+                    <div class="detail-info">
+                        <span class="detail-label">Humidity</span>
+                        <span class="detail-value" id="humidity">--%</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">💨</div>
+                    <div class="detail-info">
+                        <span class="detail-label">Wind Speed</span>
+                        <span class="detail-value" id="wind">-- m/s</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">🧭</div>
+                    <div class="detail-info">
+                        <span class="detail-label">Pressure</span>
+                        <span class="detail-value" id="pressure">-- hPa</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <div class="detail-icon">🌡️</div>
+                    <div class="detail-info">
+                        <span class="detail-label">Feels Like</span>
+                        <span class="detail-value" id="feels-like">--°C</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= HOURLY FORECAST ================= -->
+        <section class="hourly-forecast">
+            <h3 class="section-title">Hourly Forecast</h3>
+            <div class="hourly-container" id="hourly-container"></div>
+        </section>
+
+        <!-- ================= 5 DAY FORECAST ================= -->
+        <section class="daily-forecast">
+            <h3 class="section-title">5-Day Forecast</h3>
+            <div class="daily-container" id="daily-container"></div>
+        </section>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
